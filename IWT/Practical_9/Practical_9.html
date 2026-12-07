@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Connect | Student Portal</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f1f5f9;
+            color: #26364a;
+        }
+
+        nav {
+            background: #142b46;
+            padding: 16px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 { color: #55d6c2; margin: 0; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover { color: #55d6c2; }
+
+        main {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 0 18px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #dce3eb;
+        }
+
+        h2 { color: #176b78; }
+
+        .btn {
+            background: #176b78;
+            color: white;
+            border: 0;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover { background: #104c58; }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 7px 0 14px;
+            border: 1px solid #ccd5df;
+            border-radius: 5px;
+        }
+
+        .msg {
+            padding: 10px;
+            border-radius: 5px;
+            display: none;
+        }
+
+        .ok { background: #d8f3e3; color: #17643b; }
+        .err { background: #ffe0e0; color: #a32121; }
+
+        #thanks:target { display: block; }
+
+        form:has(:invalid:not(:placeholder-shown)) .err {
+            display: block;
+        }
+
+        input:invalid:not(:placeholder-shown),
+        textarea:invalid:not(:placeholder-shown) {
+            border: 2px solid #c62828;
+        }
+
+        footer {
+            background: #142b46;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media (max-width: 600px) {
+            nav { flex-direction: column; gap: 12px; }
+            nav a { margin: 0 7px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Campus Connect</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#feedback">Feedback</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section id="home" class="card">
+            <h2>Welcome, Student!</h2>
+            <p>Your learning journey starts here. Stay updated with your courses and college activities.</p>
+            <button class="btn" onclick="location.href='#courses'">
+                View Courses
+            </button>
+        </section>
+
+        <section id="courses" class="card">
+            <h2>My Courses</h2>
+            <h3>Introduction to Web Technologies</h3>
+            <p>Course Code: 26CSE0106</p>
+            <p>Group: G-10</p>
+            <button class="btn">View Details</button>
+        </section>
+
+        <section id="feedback" class="card">
+            <h2>Share Your Feedback</h2>
+            <p>We would love to hear about your learning experience.</p>
+
+            <form action="#thanks" method="get">
+
+                <label for="mail">Email Address</label>
+                <input type="email" id="mail" name="mail"
+                       placeholder="Enter your email" required>
+
+                <label for="txt">Your Message</label>
+                <textarea id="txt" name="txt" rows="3"
+                          placeholder="Write your feedback..." required></textarea>
+
+                <p class="msg err">Please fill in all fields correctly.</p>
+
+                <button class="btn" type="submit">Submit Feedback</button>
+            </form>
+
+            <p id="thanks" class="msg ok">
+                Thank you! Your feedback has been submitted.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Campus Connect | Student Portal | 2026</p>
+    </footer>
+
+</body>
+</html>

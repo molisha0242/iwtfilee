@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stationery Store - Flexbox</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f3ee; }
+    header { background: #37474f; color: #fff; padding: 18px; text-align: center; }
+
+    .menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 18px;
+      padding: 24px;
+    }
+
+    .item {
+      flex: 1 1 240px;
+      max-width: 280px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,.15);
+    }
+
+    .pic { height: 110px; }
+    .info { padding: 12px 16px; }
+    .row { display: flex; justify-content: space-between; align-items: center; }
+    .price { color: #546e7a; font-weight: bold; }
+
+    .p1 { background: #8d6e63; }
+    .p2 { background: #78909c; }
+    .p3 { background: #a1887f; }
+    .p4 { background: #607d8b; }
+    .p5 { background: #9e9d72; }
+    .p6 { background: #6d8b74; }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Stationery Store</h1></header>
+
+  <div class="menu">
+    <div class="item"><div class="pic p1"></div><div class="info">
+      <div class="row"><h3>Notebook</h3><span class="price">Rs. 60</span></div>
+      <p>Premium quality ruled notebook.</p></div></div>
+
+    <div class="item"><div class="pic p2"></div><div class="info">
+      <div class="row"><h3>Pen Set</h3><span class="price">Rs. 40</span></div>
+      <p>Smooth writing pens for daily use.</p></div></div>
+
+    <div class="item"><div class="pic p3"></div><div class="info">
+      <div class="row"><h3>Sketch Book</h3><span class="price">Rs. 120</span></div>
+      <p>Perfect for drawing and creativity.</p></div></div>
+
+    <div class="item"><div class="pic p4"></div><div class="info">
+      <div class="row"><h3>File Folder</h3><span class="price">Rs. 50</span></div>
+      <p>Keep your notes and documents organized.</p></div></div>
+
+    <div class="item"><div class="pic p5"></div><div class="info">
+      <div class="row"><h3>Highlighter Set</h3><span class="price">Rs. 90</span></div>
+      <p>Bright colours for important notes.</p></div></div>
+
+    <div class="item"><div class="pic p6"></div><div class="info">
+      <div class="row"><h3>Geometry Box</h3><span class="price">Rs. 150</span></div>
+      <p>Essential tools for maths and drawing.</p></div></div>
+  </div>
+</body>
+</html>

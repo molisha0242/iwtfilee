@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Services - Box Model</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f1eb; margin: 0; padding: 20px; }
+    h1 { text-align: center; margin-bottom: 24px; color: #493c32; }
+    .cards { text-align: center; }
+    .card {
+      display: inline-block;
+      width: 250px;
+      height: 340px;
+      margin: 12px;
+      padding: 16px;
+      border: 2px solid #9b8065;
+      border-radius: 10px;
+      background-color: #fff;
+      vertical-align: top;
+      text-align: left;
+    }
+    .img { height: 150px; border-radius: 6px; margin-bottom: 12px; }
+    .a { background: linear-gradient(135deg, #c9a77c, #806044); }
+    .b { background: linear-gradient(135deg, #91a8a0, #45665b); }
+    .c { background: linear-gradient(135deg, #c5a4a0, #815b60); }
+    .price { color: #806044; font-size: 20px; font-weight: bold; }
+    .buy { background: #806044; color: #fff; padding: 8px 20px; border: 0; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Our College Services</h1>
+  <div class="cards">
+    <div class="card">
+      <div class="img a"></div>
+      <h3>Library Access</h3>
+      <p>Access books, journals and digital study material.</p>
+      <p class="price">Free</p>
+      <button class="buy">Explore</button>
+    </div>
+
+    <div class="card">
+      <div class="img b"></div>
+      <h3>Computer Lab</h3>
+      <p>Practice programming with modern computer systems.</p>
+      <p class="price">Free</p>
+      <button class="buy">Explore</button>
+    </div>
+
+    <div class="card">
+      <div class="img c"></div>
+      <h3>Sports Facility</h3>
+      <p>Enjoy indoor and outdoor sports activities.</p>
+      <p class="price">Available</p>
+      <button class="buy">Explore</button>
+    </div>
+  </div>
+</body>
+</html>

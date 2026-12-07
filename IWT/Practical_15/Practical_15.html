@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Updates Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; font-size: 1rem; background: #fff8e7; }
+    header { background: #1746a2; color: #fff; padding: 2vh 4vw; }
+    header h1 { margin: 0; font-size: 2rem; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 16px; padding: 4%; }
+    .news { background: #fff; padding: 14px; border-radius: 6px; }
+    .news h2 { font-size: 1.15em; margin-top: 0; color: #f07818; }
+    .hero { grid-column: 1 / -1; background: #ff9f1c; color: #252525; }
+    .hero h2 { color: #1746a2; font-size: 1.6em; }
+
+    @media (min-width: 600px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 992px) {
+      .grid { grid-template-columns: repeat(3, 1fr); }
+      header h1 { font-size: 2.6rem; }
+    }
+    @media (max-width: 400px) {
+      header h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>College Updates Portal</h1>
+    <p>Latest updates from campus</p>
+  </header>
+
+  <div class="grid">
+    <div class="news hero">
+      <h2>Annual College Fest</h2>
+      <p>Get ready for exciting performances, competitions and cultural events.</p>
+    </div>
+    <div class="news">
+      <h2>Library Updates</h2>
+      <p>New books and study materials are now available.</p>
+    </div>
+    <div class="news">
+      <h2>Sports Activities</h2>
+      <p>Registration for upcoming sports events is open.</p>
+    </div>
+    <div class="news">
+      <h2>Exam Notice</h2>
+      <p>Check the latest examination schedule.</p>
+    </div>
+    <div class="news">
+      <h2>Technical Workshop</h2>
+      <p>Join the upcoming web development workshop.</p>
+    </div>
+    <div class="news">
+      <h2>Placement Updates</h2>
+      <p>New internship and placement opportunities are available.</p>
+    </div>
+  </div>
+</body>
+</html>

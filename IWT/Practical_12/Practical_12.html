@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - CSS Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #333; margin: 30px; background: #f7f5f0; }
+    h1 { color: #4e342e; }
+    .skill { color: #455a64; font-weight: bold; }
+    #name { font-size: 28px; }
+    a[href^="https"] { color: #557a46; }
+    a[target="_blank"] { text-decoration: none; }
+    ul.skills li { color: #795548; }
+    ul.skills li.skill { color: #b36b35; }
+    p.bio, p.note { background: #eee8df; padding: 8px; }
+    div p { margin-left: 10px; }
+    div > p.first { border-left: 4px solid #9b7653; }
+    p { color: gray; }
+    .bio { color: black; }
+    #bio-text { color: #8e3b46; }
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <div>
+    <p id="name">Molisha</p>
+    <p class="first bio" id="bio-text">Roll No. 2610990242 | Group G-10 | B.E. (CSE)</p>
+    <p class="note">This paragraph inherits the font and uses the class selector.</p>
+  </div>
+  <h3>Skills</h3>
+  <ul class="skills">
+    <li>HTML</li>
+    <li class="skill">CSS</li>
+    <li class="skill">JavaScript</li>
+  </ul>
+  <p>Visit: <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a></p>
+</body>
+</html>

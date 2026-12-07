@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photography Club - CSS Animations</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f0e8;
+      color: #333;
+      text-align: center;
+      margin: 0;
+    }
+    h1 { padding: 20px; color: #354f52; animation: zoom 2s infinite alternate; }
+    .banner { background: #52796f; color: white; padding: 15px; animation: slide 2s ease; }
+
+    .row { display: flex; justify-content: center; gap: 25px; padding: 25px; flex-wrap: wrap; }
+
+    .card {
+      width: 190px;
+      height: 130px;
+      padding: 20px;
+      border-radius: 12px;
+      background: #84a98c;
+      color: white;
+      transition: transform .4s, background .4s;
+    }
+    .card:hover {
+      transform: translateY(-15px);
+      background: #354f52;
+    }
+
+    .photo {
+      width: 75px;
+      height: 75px;
+      margin: 10px auto;
+      background: #e9c46a;
+      border-radius: 12px;
+      animation: rotate 4s linear infinite;
+    }
+
+    .circle {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: #e76f51;
+      animation: grow 2s infinite alternate;
+    }
+
+    .btn {
+      background: #354f52;
+      color: white;
+      border: 0;
+      padding: 14px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      animation: shake 3s infinite;
+    }
+
+    @keyframes zoom {
+      from { transform: scale(1); }
+      to { transform: scale(1.08); }
+    }
+    @keyframes slide {
+      from { transform: translateX(-100%); }
+      to { transform: translateX(0); }
+    }
+    @keyframes rotate {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes grow {
+      to { transform: scale(1.4); }
+    }
+    @keyframes shake {
+      0%, 90%, 100% { transform: rotate(0); }
+      93% { transform: rotate(-5deg); }
+      96% { transform: rotate(5deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Photography Club</h1>
+  <div class="banner">Capture Moments • Create Memories</div>
+
+  <div class="row">
+    <div class="card">
+      <h3>Nature Photography</h3>
+      <p>Explore the beauty of nature.</p>
+    </div>
+    <div class="card">
+      <h3>Portrait Photography</h3>
+      <p>Capture people and expressions.</p>
+    </div>
+    <div class="card">
+      <h3>Street Photography</h3>
+      <p>Capture everyday life.</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="photo"></div>
+    <div class="circle"></div>
+  </div>
+
+  <button class="btn">Join Our Club</button>
+
+</body>
+</html>

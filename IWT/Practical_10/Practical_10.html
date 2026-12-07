@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Accessible Student Portal</title>
+  <style>
+body { background: #f7f4ed; color: #333; }
+header { background: #292929; color: white; }
+nav a { color: #d6c3a5; }
+h2 { color: #70543e; }
+figure { background: #eee8dc; padding: 12px; }
+input { border: 1px solid #c9bda9; border-radius: 4px; }
+button { background: #70543e; color: white; border: 0; padding: 10px 20px; }
+button:hover { background: #4d392b; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <h1>Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <a href="#main">Home</a> <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <h2>Campus Notice Board</h2>
+    <figure>
+      <img src="campus.jpg" alt="Illustration of the university main building"
+           width="360" height="200">
+      <figcaption>University main building (illustration)</figcaption>
+    </figure>
+    <h2 id="contact">Contact Us</h2>
+    <form aria-labelledby="contact">
+      <label for="n">Full name (required)</label><br>
+      <input id="n" name="n" type="text" required aria-required="true" autocomplete="name"><br>
+      <label for="e">Email address</label><br>
+      <input id="e" name="e" type="email" autocomplete="email"><br>
+      <button type="submit">Send</button>
+      <p role="status" aria-live="polite" id="status"></p>
+    </form>
+  </main>
+</body>
+</html>

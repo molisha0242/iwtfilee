@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Portal - Pseudo Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; background: #f5f3ed; line-height: 1.6; }
+    h1 { color: #394867; }
+
+    /* Pseudo-classes */
+    a:hover { color: #e67e22; }
+    button:hover { background: #394867; color: white; }
+    input:focus { background: #fff3cd; border: 2px solid #e67e22; }
+    li:first-child { color: #d35400; font-weight: bold; }
+    li:nth-child(3) { color: #287a68; }
+    li:last-child { font-style: italic; }
+    li:only-child { text-decoration: underline; }
+    input:required { border-left: 4px solid #e67e22; }
+
+    /* Pseudo-elements */
+    h1::after { content: " 📚"; }
+    h2::before { content: "★ "; color: #e67e22; }
+    p::first-line { font-weight: bold; }
+    p::selection { background: #f9d976; color: #333; }
+    .notice::after { content: " - Limited Seats!"; color: #c0392b; font-weight: bold; }
+    li::marker { color: #e67e22; }
+
+    button { padding: 10px 20px; background: #e67e22; color: white; border: 0; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h1>Library Portal</h1>
+
+  <p>Welcome to our college library. Explore books, journals and other learning resources.</p>
+
+  <h2>Library Facilities</h2>
+  <ul>
+    <li>Digital Library</li>
+    <li>Reading Room</li>
+    <li>Book Borrowing</li>
+    <li>Research Journals</li>
+  </ul>
+
+  <h2>Membership</h2>
+  <p class="notice">Register for library membership today</p>
+
+  <label>Student Name:</label>
+  <input type="text" required placeholder="Enter your name">
+
+  <p>Visit our <a href="https://www.chitkara.edu.in">College Website</a>.</p>
+
+  <button>Join Library</button>
+
+</body>
+</html>
