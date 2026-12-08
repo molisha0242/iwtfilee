@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Website</title>
+
+    <style>
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        .event {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .event img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .container {
+                width: 95%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            .event {
+                padding: 12px;
+            }
+        }
+          .event img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>College Annual Fest 2026</h1>
+    <p>Celebrate Talent, Creativity and Innovation</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Events</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <h2>Upcoming Events</h2>
+
+    <div class="event">
+        <h3>Music Competition</h3>
+        <img src="music.jpg"
+             alt="Music Competition"
+             loading="lazy">
+        <p>Showcase your musical talent and enjoy live performances.</p>
+        <button>Register Now</button>
+    </div>
+
+    <div class="event">
+        <h3>Dance Competition</h3>
+        <img src="dance.jpg"
+             alt="Dance Competition"
+             loading="lazy">
+        <p>Participate in exciting dance performances.</p>
+        <button>Register Now</button>
+    </div>
+
+    <div class="event">
+        <h3>Technical Event</h3>
+        <img src="technical.jpg"
+             alt="Technical Event"
+             loading="lazy">
+        <p>Explore innovation through technical competitions.</p>
+        <button>Register Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 College Annual Fest. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
